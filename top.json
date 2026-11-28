@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795886140,
+  "updated": 1795895667,
   "users": [
     {
       "pos": 1,
@@ -589,8 +589,8 @@
       "color": "#5d078f",
       "roles": [
         {
-          "name": "mod",
-          "color": "#2ecc71"
+          "name": "verde",
+          "color": null
         },
         {
           "name": "Booster",
