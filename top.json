@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795930162,
+  "updated": 1795930549,
   "users": [
     {
       "pos": 1,
@@ -623,7 +623,7 @@
       "avatar": "https://cdn.discordapp.com/avatars/1393323566526632056/151d5c8a371e6dfe7d09f96611763ce6.png?size=1024",
       "decoration": null,
       "banner": "https://cdn.discordapp.com/banners/1393323566526632056/a_707a2b4289f9ff8e2e1830dde6656f4c.gif?size=512",
-      "color": "#593b73",
+      "color": "#28503c",
       "roles": [],
       "joined": null
     },
@@ -1227,7 +1227,7 @@
       "level": 9,
       "progress": 92.1,
       "name": "Bry",
-      "avatar": "https://cdn.discordapp.com/avatars/1252303723175215216/721b8baa100c4e730b9fa24e3a1d3fce.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1252303723175215216/fac651fca128e528ca7a935eb3a312d4.png?size=1024",
       "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_a0ff7f9be49be57356dd3cf0d9c02605.png?size=96",
       "banner": null,
       "color": "#000000",
