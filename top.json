@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795931546,
+  "updated": 1795931934,
   "users": [
     {
       "pos": 1,
@@ -678,7 +678,7 @@
       "name": "papitamani",
       "avatar": "https://cdn.discordapp.com/embed/avatars/1.png",
       "decoration": null,
-      "banner": null,
+      "banner": "https://cdn.discordapp.com/banners/880978370077274132/d2c7decc59b3bb0f218ca87f9f54e14c.png?size=512",
       "color": "#727272",
       "roles": [],
       "joined": null
