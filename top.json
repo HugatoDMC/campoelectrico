@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795987608,
+  "updated": 1795988011,
   "users": [
     {
       "pos": 1,
@@ -177,10 +177,10 @@
       "level": 34,
       "progress": 66.7,
       "name": "Repli",
-      "avatar": "https://cdn.discordapp.com/avatars/715631964249391213/be75b5b4b37cea89ab0d531f3303bada.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/715631964249391213/7139ac46356013f81fcf9d612647969b.png?size=1024",
       "decoration": null,
       "banner": null,
-      "color": "#dcbbbd",
+      "color": "#cca693",
       "roles": [],
       "joined": "2026-11-04"
     },
