@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795994623,
+  "updated": 1795995012,
   "users": [
     {
       "pos": 1,
@@ -64,7 +64,7 @@
       "xp": 1427149,
       "level": 47,
       "progress": 90.8,
-      "name": "Sawagi Velacorn",
+      "name": "-",
       "avatar": "https://cdn.discordapp.com/avatars/1000627046197768202/4b6bd652fe739192af1a50e6e6b9daf7.png?size=1024",
       "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_f997880d666be69b7782bb377617b4fd.png?size=96",
       "banner": null,
@@ -400,8 +400,8 @@
       "xp": 334867,
       "level": 24,
       "progress": 34.7,
-      "name": "Rinzhuang gonzales𓆟",
-      "avatar": "https://cdn.discordapp.com/avatars/1200305742415155300/fc31356f88f570ed2335be8cb1fd5661.png?size=1024",
+      "name": "rin𓆟",
+      "avatar": "https://cdn.discordapp.com/avatars/1200305742415155300/bfdc8f0990fcf3fc2918efee1cd3c723.png?size=1024",
       "decoration": null,
       "banner": "https://cdn.discordapp.com/banners/1200305742415155300/ff8ab6d576b74d3f910abaeea21cecac.png?size=512",
       "color": "#7c7c7c",
