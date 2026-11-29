@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1795991122,
+  "updated": 1795991518,
   "users": [
     {
       "pos": 1,
@@ -65,7 +65,7 @@
       "level": 47,
       "progress": 90.8,
       "name": "Sawagi Velacorn",
-      "avatar": "https://cdn.discordapp.com/avatars/1000627046197768202/78a5a330219ddcc80405837cc9c63411.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1000627046197768202/4b6bd652fe739192af1a50e6e6b9daf7.png?size=1024",
       "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_f997880d666be69b7782bb377617b4fd.png?size=96",
       "banner": null,
       "color": "#051b57",
@@ -275,10 +275,10 @@
       "level": 28,
       "progress": 90.1,
       "name": "Snail-Clay",
-      "avatar": "https://cdn.discordapp.com/avatars/1295046645976662198/d02e8db8f1a2127b96c983dd3689b018.png?size=1024",
-      "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_28455bc12c3d5ad1366b5664b6c0a8f1.png?size=96",
+      "avatar": "https://cdn.discordapp.com/avatars/1295046645976662198/1f1c1ee4d96bb72a9b7cbdeafc3fae3a.png?size=1024",
+      "decoration": null,
       "banner": null,
-      "color": "#c5bbc9",
+      "color": "#000000",
       "roles": [],
       "joined": null
     },
