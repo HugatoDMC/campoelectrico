@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796068152,
+  "updated": 1796068546,
   "users": [
     {
       "pos": 1,
@@ -1042,7 +1042,7 @@
       "name": "❝ 𝓝𝓲𝓪 ❞",
       "avatar": "https://cdn.discordapp.com/avatars/788089543756742656/edc81ef71a49f294348f2ed605a043df.png?size=1024",
       "decoration": null,
-      "banner": "https://cdn.discordapp.com/banners/788089543756742656/a_e647cec7b009a691ec62be89daab1d27.gif?size=512",
+      "banner": null,
       "color": "#000000",
       "roles": [],
       "joined": null
