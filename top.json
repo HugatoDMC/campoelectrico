@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796184897,
+  "updated": 1796185284,
   "users": [
     {
       "pos": 1,
@@ -1016,9 +1016,9 @@
       "level": 11,
       "progress": 71.0,
       "name": "𝖋𝖑𝖔𝖗.",
-      "avatar": "https://cdn.discordapp.com/avatars/1416510827862950078/e4b63da168ca2d45d70df7845cc3080a.png?size=1024",
-      "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_0d70523457a737eb7f6df9645021d8be.png?size=96",
-      "banner": "https://cdn.discordapp.com/banners/1416510827862950078/a_289042576284977f5858107481efe67d.gif?size=512",
+      "avatar": "https://cdn.discordapp.com/avatars/1416510827862950078/0357c20bd0fb6851f062eb8800091390.png?size=1024",
+      "decoration": null,
+      "banner": "https://cdn.discordapp.com/banners/1416510827862950078/a_4468ec57a421b5ca0276eb20ddf16b3a.gif?size=512",
       "color": "#ff85a6",
       "roles": [],
       "joined": null
