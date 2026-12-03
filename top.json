@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796266782,
+  "updated": 1796267182,
   "users": [
     {
       "pos": 1,
@@ -403,7 +403,7 @@
       "name": "rin𓆟",
       "avatar": "https://cdn.discordapp.com/avatars/1200305742415155300/2667a2a9a8030b79ca79fab550e7352c.png?size=1024",
       "decoration": null,
-      "banner": "https://cdn.discordapp.com/banners/1200305742415155300/090b95f7b8a96daceec45cb7bbc15688.png?size=512",
+      "banner": null,
       "color": "#7c7c7c",
       "roles": [],
       "joined": null
