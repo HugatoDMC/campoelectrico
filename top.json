@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796267488,
+  "updated": 1796267877,
   "users": [
     {
       "pos": 1,
@@ -710,7 +710,7 @@
       "name": "Eurotica",
       "avatar": "https://cdn.discordapp.com/avatars/1251276588616781838/1d567df634ccf3a14c88f4819af0f561.png?size=1024",
       "decoration": null,
-      "banner": "https://cdn.discordapp.com/banners/1251276588616781838/d8de820d68172a9dfb49c018bbef31bb.png?size=512",
+      "banner": null,
       "color": "#000000",
       "roles": [],
       "joined": null
