@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796326393,
+  "updated": 1796326787,
   "users": [
     {
       "pos": 1,
@@ -1014,7 +1014,7 @@
       "name": "𝖋𝖑𝖔𝖗.",
       "avatar": "https://cdn.discordapp.com/avatars/1416510827862950078/0357c20bd0fb6851f062eb8800091390.png?size=1024",
       "decoration": null,
-      "banner": "https://cdn.discordapp.com/banners/1416510827862950078/a_4468ec57a421b5ca0276eb20ddf16b3a.gif?size=512",
+      "banner": null,
       "color": "#ff85a6",
       "roles": [],
       "joined": null
@@ -1143,7 +1143,7 @@
       "level": 10,
       "progress": 73.6,
       "name": "Night hunter",
-      "avatar": "https://cdn.discordapp.com/avatars/1146816167806255288/ea29c185ce6ce493cbba2041884280c8.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1146816167806255288/b159ae8640d02559e8db6ff47b2e6ce6.png?size=1024",
       "decoration": null,
       "banner": null,
       "color": "#060e15",
