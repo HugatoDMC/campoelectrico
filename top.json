@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796346746,
+  "updated": 1796347137,
   "users": [
     {
       "pos": 1,
@@ -1015,7 +1015,7 @@
       "avatar": "https://cdn.discordapp.com/avatars/1416510827862950078/0357c20bd0fb6851f062eb8800091390.png?size=1024",
       "decoration": null,
       "banner": null,
-      "color": "#ff85a6",
+      "color": "#423f40",
       "roles": [],
       "joined": null
     },
