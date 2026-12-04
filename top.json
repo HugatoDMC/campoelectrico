@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796406419,
+  "updated": 1796406816,
   "users": [
     {
       "pos": 1,
@@ -788,10 +788,10 @@
       "level": 15,
       "progress": 18.0,
       "name": "five",
-      "avatar": "https://cdn.discordapp.com/avatars/1053811751633830008/bf4ef472d5a4efcdb406578c9c13bdda.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1053811751633830008/0885a5c0315d9c8f60956f93746d2167.png?size=1024",
       "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_aa54739e05fcfa78e9f2649e6bbffa38.png?size=96",
       "banner": null,
-      "color": "#6d68b9",
+      "color": "#e68514",
       "roles": [],
       "joined": null
     },
