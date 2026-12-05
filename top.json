@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796507600,
+  "updated": 1796507990,
   "users": [
     {
       "pos": 1,
@@ -501,7 +501,7 @@
       "name": "K♡",
       "avatar": "https://cdn.discordapp.com/avatars/600446441189539874/7850c2066d4def8596e589b9d0c861b7.png?size=1024",
       "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_f997880d666be69b7782bb377617b4fd.png?size=96",
-      "banner": null,
+      "banner": "https://cdn.discordapp.com/banners/600446441189539874/a_fc37023e6da067960725326da41ea3b4.gif?size=512",
       "color": "#210021",
       "roles": [],
       "joined": null
