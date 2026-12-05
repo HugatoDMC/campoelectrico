@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796474414,
+  "updated": 1796474804,
   "users": [
     {
       "pos": 1,
@@ -275,10 +275,10 @@
       "level": 28,
       "progress": 90.1,
       "name": "Snail-Clay",
-      "avatar": "https://cdn.discordapp.com/avatars/1295046645976662198/1c8dbbbc8f4d60563f9f505f06cc0060.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1295046645976662198/e7ef8553374276dcf09774ec86f898c9.png?size=1024",
       "decoration": null,
       "banner": null,
-      "color": "#fb6c0b",
+      "color": "#000000",
       "roles": [],
       "joined": null
     },
