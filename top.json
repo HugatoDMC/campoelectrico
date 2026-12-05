@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796437973,
+  "updated": 1796438367,
   "users": [
     {
       "pos": 1,
@@ -1068,10 +1068,10 @@
       "level": 11,
       "progress": 31.6,
       "name": "Davus Bravus",
-      "avatar": "https://cdn.discordapp.com/avatars/1172654949461655632/84769baee475c7305e719ef40e5c4410.png?size=1024",
+      "avatar": "https://cdn.discordapp.com/avatars/1172654949461655632/c749ac1d16249669275f0c00faedbf84.png?size=1024",
       "decoration": null,
       "banner": null,
-      "color": "#6f3db3",
+      "color": "#afd09b",
       "roles": [],
       "joined": null
     },
