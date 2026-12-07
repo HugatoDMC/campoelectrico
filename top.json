@@ -1,6 +1,6 @@
 {
   "server": "Campo Eléctrico",
-  "updated": 1796603714,
+  "updated": 1796604108,
   "users": [
     {
       "pos": 1,
@@ -64,11 +64,11 @@
       "xp": 1427149,
       "level": 47,
       "progress": 90.8,
-      "name": "1000627046197768202",
-      "avatar": null,
-      "decoration": null,
+      "name": "Velacorn",
+      "avatar": "https://cdn.discordapp.com/avatars/1000627046197768202/fe252af28ba809db13e7dd56958851cc.png?size=1024",
+      "decoration": "https://cdn.discordapp.com/avatar-decoration-presets/a_f997880d666be69b7782bb377617b4fd.png?size=96",
       "banner": null,
-      "color": null,
+      "color": "#051b57",
       "roles": [],
       "joined": "2026-11-28"
     },
